@@ -3,7 +3,6 @@ body {
     padding: 0;
     background-color: black;
     color: #333;
-    font-family: sans-serif;
 }
 
 header {
@@ -11,6 +10,7 @@ header {
     color: #333;
     padding: 10px;
     text-align: center;
+    font-family: 'Bebas Neue', cursive;
 }
 
 .content-tab {
